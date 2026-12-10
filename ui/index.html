@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <title>Przeglądarka dostępna</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+  <div id="tabbar">
+    <div id="tabs" role="group" data-i18n-label="tabs"></div>
+    <button data-command="newTab" data-i18n-label="newTab" data-i18n-title="newTabTitle">+</button>
+  </div>
+
+  <header id="toolbar">
+    <button id="back" data-command="back" data-i18n-label="back" data-i18n-title="backTitle">←</button>
+    <button id="forward" data-command="forward" data-i18n-label="forward" data-i18n-title="forwardTitle">→</button>
+    <button data-command="reload" data-i18n-label="reload" data-i18n-title="reloadTitle">⟳</button>
+    <form id="addressForm">
+      <input id="address" type="text" spellcheck="false" data-i18n-label="addressLabel" data-i18n-placeholder="addressPlaceholder">
+    </form>
+    <button id="panelButton" data-i18n="a11yButton" data-i18n-title="a11yButtonTitle"></button>
+  </header>
+
+  <aside id="panel" data-i18n-label="a11yPanel">
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <label><span data-i18n="language"></span>
+      <select id="language">
+        <option value="pl" lang="pl">Polski</option>
+        <option value="en" lang="en">English</option>
+      </select>
+    </label>
+
+    <h2 data-i18n="profiles"></h2>
+    <div class="grid">
+      <button data-profile="wzrok" data-i18n="pVision"></button>
+      <button data-profile="daltonizm" data-i18n="pColor"></button>
+      <button data-profile="dysleksja" data-i18n="pDyslexia"></button>
+      <button data-profile="motoryka" data-i18n="pMotor"></button>
+      <button data-profile="skupienie" data-i18n="pFocus"></button>
+      <button data-profile="bezRuchu" data-i18n="pStill"></button>
+      <button data-profile="czytnik" data-i18n="pReader"></button>
+      <button data-command="reset" data-i18n="resetAll"></button>
+    </div>
+
+    <h2 data-i18n="settings"></h2>
+    <label><span data-i18n="zoom"></span> <output id="zoomValue"></output>
+      <input type="range" id="zoom" min="0.8" max="3" step="0.1">
+    </label>
+    <label class="check"><input type="checkbox" data-setting="contrast"> <span data-i18n="contrast"></span></label>
+    <label><span data-i18n="colorVision"></span>
+      <select id="colorVision">
+        <option value="none" data-i18n="cvNone"></option>
+        <option value="deuteranopia" data-i18n="cvDeuteranopia"></option>
+        <option value="protanopia" data-i18n="cvProtanopia"></option>
+        <option value="tritanopia" data-i18n="cvTritanopia"></option>
+      </select>
+    </label>
+    <label id="strengthRow"><span data-i18n="colorStrength"></span> <output id="strengthValue"></output>
+      <input type="range" id="colorStrength" min="0.2" max="1" step="0.1">
+    </label>
+    <label class="check"><input type="checkbox" data-setting="dyslexia"> <span data-i18n="dyslexia"></span></label>
+    <label class="check"><input type="checkbox" data-setting="ruler"> <span data-i18n="ruler"></span></label>
+    <label class="check"><input type="checkbox" data-setting="motor"> <span data-i18n="motor"></span></label>
+    <label class="check"><input type="checkbox" data-setting="reader"> <span data-i18n="reader"></span></label>
+    <label class="check"><input type="checkbox" data-setting="noMotion"> <span data-i18n="noMotion"></span></label>
+    <label class="check"><input type="checkbox" data-setting="labels"> <span data-i18n="labels"></span></label>
+
+    <h2 data-i18n="readAloud"></h2>
+    <div class="grid">
+      <button data-command="speak" data-i18n="read"></button>
+      <button data-command="stop" data-i18n="stop"></button>
+    </div>
+
+    <h2 data-i18n="aiHeading"></h2>
+    <label class="check"><input type="checkbox" data-setting="ai"> <span data-i18n="aiEnable"></span></label>
+    <div id="aiBox">
+      <label><span data-i18n="provider"></span>
+        <select id="provider"></select>
+      </label>
+      <label id="urlRow"><span data-i18n="apiUrl"></span>
+        <input type="text" id="apiUrl" spellcheck="false" placeholder="http://localhost:1234/v1">
+      </label>
+      <label id="modelRow"><span data-i18n="model"></span>
+        <input type="text" id="model" list="models" spellcheck="false" autocomplete="off">
+        <datalist id="models"></datalist>
+      </label>
+      <button type="button" id="listModels" data-command="aiListModels" data-i18n="listModels"></button>
+      <p class="hint" id="privacy"></p>
+      <div class="grid">
+        <button class="ai" data-command="aiSummary" data-i18n="summarize"></button>
+        <button class="ai" data-command="aiSimplify" data-i18n="simplify"></button>
+        <button class="ai" data-command="aiImages" data-i18n="describe"></button>
+      </div>
+      <p class="hint" data-i18n="visionHint"></p>
+      <form id="keyForm">
+        <label><span data-i18n="apiKey"></span> <span id="keyState"></span>
+          <input type="password" id="key" autocomplete="off" data-i18n-placeholder="keyPlaceholder">
+        </label>
+        <div class="grid">
+          <button type="submit" data-i18n="saveKey"></button>
+          <button type="button" id="removeKey" data-i18n="removeKey"></button>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <script src="../lib/i18n.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>

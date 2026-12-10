@@ -1,0 +1,16 @@
+{
+  "name": "przegladarka-dostepna",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/unit.js && electron test/app-smoke.js"
+  },
+  "devDependencies": {
+    "electron": "45.7.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.19.0"
+  }
+}

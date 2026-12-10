@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:">
+  <title>Strona testowa z błędami dostępności</title>
+</head>
+<body>
+  <nav><a href="https://example.com/menu">Menu</a></nav>
+  <article>
+    <h1>Strona z błędami dostępności</h1>
+    <p>Ten akapit udaje zwykły artykuł. Ma wystarczająco dużo tekstu, aby przeglądarka uznała go za główną treść strony i mogła pokazać go w trybie czytania bez menu i stopki.</p>
+    <p>Drugi akapit sprawdza streszczanie i czytanie na głos. Przyjmujemy wnioski do 15 marca, a spóźnione zgłoszenia nie będą rozpatrywane przez komisję.</p>
+    <p><span style="color: red">Pola czerwone są błędne</span>, a <span style="color: green">zielone poprawne</span>.</p>
+    <img id="nodesc" width="120" height="80" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='80'%3E%3Crect width='120' height='80' fill='%23c33'/%3E%3C/svg%3E">
+    <img id="photo" width="80" height="80" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAIAAAABc2X6AAAAdUlEQVR4nO3PAQkAIBDAQLPYydaGMoawP1iA3drnjmp9PwAGBgYGBgYeE3A94HrA9YDrAdcDrgdcD7gecD3gesD1gOsB1wOuB1wPuB5wPeB6wPWA6wHXA64HXA+4HnA94HrA9YDrAdcDrgdcD7gecD3gesD1HoVBjNLJQ+q7AAAAAElFTkSuQmCC">
+    <p><a id="emptylink" href="https://example.com/kontakt-z-nami"></a><button id="emptybutton" title="Szukaj"></button></p>
+    <form><input id="field" placeholder="Twój e-mail" tabindex="5"></form>
+  </article>
+  <footer>Stopka</footer>
+</body>
+</html>
