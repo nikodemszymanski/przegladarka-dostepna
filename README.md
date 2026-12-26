@@ -5,6 +5,14 @@
 Przeglądarka na Electronie (silnik Chromium), która przerabia strony pod różne potrzeby.
 Interfejs po polsku i angielsku (przełącznik w panelu).
 
+## Demo: ta sama strona przed i po
+
+![Widok standardowy i widok z wysokim kontrastem oraz powiększeniem 150%](media/przed-po.jpg)
+
+[Zobacz 22-sekundowe demo (MP4)](media/demo-przegladarka-dostepna.mp4)
+
+Nagranie pokazuje działającą aplikację na fikcyjnej stronie biblioteki: widok standardowy, wysoki kontrast z powiększeniem 150%, linijkę do czytania i tryb skupienia. Funkcje AI są w tym pokazie wyłączone.
+
 ## Uruchomienie
 
 - Windows z folderem `runtime`: kliknij dwukrotnie `Uruchom.bat`.

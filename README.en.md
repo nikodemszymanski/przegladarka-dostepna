@@ -3,6 +3,14 @@
 A browser built on Electron (Chromium engine) that adapts web pages to different needs.
 The interface is available in English and Polish (switch it in the panel).
 
+## Demo
+
+![Before and after: standard view and high contrast at 150%](media/przed-po.jpg)
+
+[Watch the 22-second demo (MP4, Polish captions)](media/demo-przegladarka-dostepna.mp4)
+
+The video shows the actual Electron app adapting the same fictional library page: default view, high contrast with 150% zoom, a reading ruler for dyslexia, and a distraction-free reading view. The AI features are off in the demo.
+
 ## Running
 
 - Windows, with the `runtime` folder: double-click `Uruchom.bat`.
